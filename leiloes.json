@@ -1,0 +1,68 @@
+{
+ "em": "2026-12-16T14:59:08Z",
+ "lista": [
+  {
+   "id": "to-detran-araguaina-2026-12-21",
+   "nome": "Detran-TO, pátio de Araguaína",
+   "orgao": "Detran do Tocantins",
+   "uf": "TO",
+   "cidade": "Araguaína",
+   "datas": [
+    {
+     "d": "2026-12-21",
+     "h": "a partir das 9h, horário do Tocantins"
+    }
+   ],
+   "visita": "16, 17 e 18/12, das 8h às 12h e das 14h às 18h",
+   "leiloeiro": "Lucas Fernandes Almeida",
+   "registro": "JUCETINS nº 049 (informado no site do leiloeiro)",
+   "obs": "374 veículos: 150 para circulação e 224 sucatas. Online.",
+   "site": "https://www.sancarleiloes.com.br/"
+  },
+  {
+   "id": "mt-semob-cuiaba-2027-01-05",
+   "nome": "Semob Cuiabá, repescagem",
+   "orgao": "Prefeitura de Cuiabá (Semob), edital 005/2026",
+   "uf": "MT",
+   "cidade": "Cuiabá",
+   "datas": [
+    {
+     "d": "2027-01-05",
+     "h": "a partir das 9h"
+    }
+   ],
+   "cadastro": "Até 48 horas antes do leilão",
+   "leiloeiro": "Anna Karoline Santos do Amaral",
+   "registro": "JUCEMAT nº 107, situação regular",
+   "obs": "Lotes que não venderam nas sessões de dezembro. Online.",
+   "site": "https://www.focoleiloes.com.br/leiloes",
+   "edital": "https://0f059bf4b117e845.cdn.gocache.net/leiloes/0000000498/arquivos/edital-0052026-6b13061c017f6.pdf"
+  },
+  {
+   "id": "mt-nova-mutum-2027-01-12",
+   "nome": "Prefeitura de Nova Mutum",
+   "orgao": "Prefeitura de Nova Mutum, edital 001/2026",
+   "uf": "MT",
+   "cidade": "Nova Mutum",
+   "datas": [
+    {
+     "d": "2027-01-12",
+     "h": "lances até 8h",
+     "o": "veículos conservados"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "lances até 8h",
+     "o": "segunda chamada dos conservados"
+    }
+   ],
+   "visita": "5 a 8/01, das 8h às 11h e das 13h15 às 16h15, no Pátio Nova Mutum",
+   "cadastro": "Até 72 horas antes do encerramento",
+   "leiloeiro": "Flares Aguiar da Silva",
+   "registro": "JUCEMAT nº 19, situação regular",
+   "obs": "87 veículos conservados. Online. Na segunda chamada, o lance mínimo cai pela metade. Em 16/12 os lotes ainda não apareciam no site do leiloeiro: veja a lista no edital ou ligue (65) 3025-7500.",
+   "site": "https://www.faleiloes.com.br/",
+   "edital": "https://cdn.powermix.com.br/storage/webdisco/2026/12/14/outros/b90e7c3d5ae6ef416dce017d82ad94a0-powermix-com-br.pdf"
+  }
+ ]
+}
